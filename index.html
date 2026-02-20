@@ -1,280 +1,261 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Patch FIFA 14 Atualizado 2026</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Patch FIFA 14 Atualizado 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- SEO -->
-    <meta name="description" content="Baixe o patch atualizado do FIFA 14 temporada 2026 com elencos atualizados.">
-    <meta name="robots" content="index, follow">
+<meta name="description" content="Baixe o patch atualizado do FIFA 14 temporada 2026.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --header-bg: #1e293b;
-            --card-bg: #1e293b;
-            --text-light: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent-green: #10b981;
-            --accent-green-hover: #059669;
-            --accent-blue: #3b82f6;
-            --accent-blue-hover: #2563eb;
-            --error-color: #ef4444;
-        }
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#f8fafc;
+  --muted:#94a3b8;
+  --blue:#3b82f6;
+  --green:#10b981;
+  --red:#ef4444;
+}
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+*{box-sizing:border-box;margin:0;padding:0}
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: var(--bg-color);
-            color: var(--text-light);
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
+body{
+  font-family:Poppins, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
 
-        header {
-            background: var(--header-bg);
-            padding: 20px;
-            font-size: 24px;
-            font-weight: 700;
-            text-align: center;
-            border-bottom: 2px solid #334155;
-        }
+header{
+  background:#1e293b;
+  padding:20px;
+  text-align:center;
+  font-weight:700;
+  font-size:24px;
+}
 
-        .hero {
-            text-align: center;
-            padding: 50px 20px 20px;
-        }
+.container{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 20px;
+}
 
-        .hero h2 {
-            font-size: 32px;
-            margin-bottom: 10px;
-        }
+.card{
+  background:var(--card);
+  padding:40px;
+  border-radius:16px;
+  width:100%;
+  max-width:420px;
+  text-align:center;
+  transition:.25s;
+}
 
-        .hero p {
-            font-size: 16px;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto;
-        }
+.card:hover{
+  transform:translateY(-4px);
+}
 
-        .container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 40px 20px;
-            flex: 1;
-        }
+input{
+  width:100%;
+  padding:14px;
+  margin-top:18px;
+  border-radius:8px;
+  border:2px solid #334155;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  font-size:16px;
+}
 
-        .card {
-            background: var(--card-bg);
-            padding: 40px 30px;
-            width: 100%;
-            max-width: 450px;
-            border-radius: 16px;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
-            text-align: center;
-            transition: transform .25s ease, box-shadow .25s ease;
-        }
+input.error{
+  border-color:var(--red);
+  animation:shake .3s;
+}
 
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.4);
-        }
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-5px)}
+  75%{transform:translateX(5px)}
+}
 
-        input[type="text"] {
-            width: 100%;
-            padding: 15px;
-            margin-top: 20px;
-            border-radius: 8px;
-            border: 2px solid #334155;
-            background: #0f172a;
-            color: white;
-            font-size: 16px;
-            text-align: center;
-            outline: none;
-            transition: border-color 0.3s;
-        }
+.btn{
+  width:100%;
+  padding:14px;
+  margin-top:18px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+}
 
-        input:focus {
-            border-color: var(--accent-blue);
-        }
+.verify-btn{background:var(--blue);color:white}
+.download-btn{background:var(--green);color:white}
 
-        input.error {
-            border-color: var(--error-color);
-            animation: shake 0.3s;
-        }
+.error-msg{
+  color:var(--red);
+  margin-top:10px;
+  display:none;
+  font-size:14px;
+}
 
-        @keyframes shake {
-            0%,100% { transform: translateX(0); }
-            25% { transform: translateX(-5px); }
-            75% { transform: translateX(5px); }
-        }
+/* ADMIN MODAL */
 
-        .error-msg {
-            color: var(--error-color);
-            font-size: 14px;
-            margin-top: 10px;
-            display: none;
-        }
+#adminModal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.7);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
 
-        .btn {
-            display: block;
-            width: 100%;
-            padding: 15px 20px;
-            margin-top: 20px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 16px;
-            border: none;
-            cursor: pointer;
-            transition: background 0.3s ease, transform 0.15s ease;
-        }
-
-        .btn:active {
-            transform: scale(0.97);
-        }
-
-        .verify-btn {
-            background: var(--accent-blue);
-            color: white;
-        }
-
-        .verify-btn:hover {
-            background: var(--accent-blue-hover);
-        }
-
-        .download-btn {
-            background: var(--accent-green);
-            color: white;
-        }
-
-        .download-btn:hover {
-            background: var(--accent-green-hover);
-        }
-
-        #download-section {
-            display: none;
-        }
-
-        footer {
-            text-align: center;
-            padding: 24px;
-            background: var(--header-bg);
-            color: var(--text-muted);
-            font-size: 14px;
-            margin-top: auto;
-        }
-    </style>
+.admin-box{
+  background:#1e293b;
+  padding:30px;
+  border-radius:12px;
+  width:90%;
+  max-width:400px;
+  text-align:center;
+}
+</style>
 </head>
 <body>
 
 <header>⚽ Patch FIFA 14 Atualizado 2026</header>
 
-<div class="hero">
-    <h2>Liberar Download</h2>
-    <p>Assista ao vídeo para pegar a senha secreta e liberar o seu patch atualizado!</p>
-</div>
-
 <div class="container">
 
-    <div class="card" id="code-section">
-        <h3>🔑 Insira o Código</h3>
-        <p style="color: var(--text-muted); font-size: 14px;">
-            O código aparece durante o vídeo.
-        </p>
+<div class="card" id="code-section">
+  <h3>🔑 Insira o Código</h3>
+  <input id="videoCode" placeholder="Digite o código">
+  <p class="error-msg" id="errorMessage">Código incorreto</p>
+  <button class="btn verify-btn" onclick="checkCode()">Verificar</button>
+</div>
 
-        <input type="text" id="videoCode" placeholder="Digite o código aqui...">
-        <p class="error-msg" id="errorMessage">Código incorreto! Tente novamente.</p>
-
-        <button class="btn verify-btn" onclick="checkCode()">Verificar Código</button>
-    </div>
-
-    <div class="card" id="download-section">
-        <h3>✅ Código Aceito!</h3>
-        <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">
-            Seu patch está pronto. Divirta-se!
-        </p>
-
-        <a href="LINK_DO_SEU_DOWNLOAD_AQUI"
-           class="btn download-btn"
-           target="_blank"
-           rel="noopener noreferrer">
-           ⬇️ Baixar Patch FIFA 14
-        </a>
-    </div>
+<div class="card" id="download-section" style="display:none">
+  <h3>✅ Liberado!</h3>
+  <a href="LINK_DO_SEU_DOWNLOAD_AQUI"
+     class="btn download-btn"
+     target="_blank"
+     rel="noopener noreferrer">
+     ⬇️ Baixar Patch
+  </a>
+</div>
 
 </div>
 
-<footer>© 2026 Patch FIFA 14 - Todos os direitos reservados.</footer>
+<!-- 🔐 ADMIN MODAL -->
+<div id="adminModal">
+  <div class="admin-box">
+    <h3>Painel Admin</h3>
+
+    <input id="adminPass" placeholder="Senha admin">
+    <button class="btn verify-btn" onclick="loginAdmin()">Entrar</button>
+
+    <div id="adminArea" style="display:none;margin-top:15px">
+      <input id="newCode" placeholder="Nova senha do vídeo">
+      <button class="btn download-btn" onclick="updateHash()">Atualizar Hash</button>
+      <p style="margin-top:10px;font-size:12px;color:#94a3b8">
+        A nova senha passa a valer imediatamente.
+      </p>
+    </div>
+  </div>
+</div>
 
 <script>
-    // 🔐 HASH da senha DAVI2030
-    const codigoHash = "a9cc54d6e25c9adb9ff9534ab47c28de56178acc9a3f51bbc296cf60d3f58e8b";
+// ================= CONFIG =================
 
-    let tentativas = 0;
-    const maxTentativas = 5;
+// hash inicial = DAVI2030
+const defaultHash = "a9cc54d6e25c9adb9ff9534ab47c28de56178acc9a3f51bbc296cf60d3f58e8b";
+const adminPassword = "admin123";
 
-    async function sha256(text) {
-        const buffer = await crypto.subtle.digest(
-            "SHA-256",
-            new TextEncoder().encode(text)
-        );
-        return Array.from(new Uint8Array(buffer))
-            .map(b => b.toString(16).padStart(2, "0"))
-            .join("");
-    }
+let tentativas = 0;
+const maxTentativas = 5;
 
-    async function checkCode() {
-        const inputEl = document.getElementById("videoCode");
-        const errorMessage = document.getElementById("errorMessage");
-        const codeSection = document.getElementById("code-section");
-        const downloadSection = document.getElementById("download-section");
+// carrega hash salva
+let codigoHash = localStorage.getItem("patch_hash") || defaultHash;
 
-        tentativas++;
+// ================= HASH =================
 
-        if (tentativas > maxTentativas) {
-            errorMessage.style.display = "block";
-            errorMessage.textContent = "Muitas tentativas. Recarregue a página.";
-            return;
-        }
+async function sha256(text){
+  const buffer = await crypto.subtle.digest(
+    "SHA-256",
+    new TextEncoder().encode(text)
+  );
+  return Array.from(new Uint8Array(buffer))
+    .map(b=>b.toString(16).padStart(2,"0"))
+    .join("");
+}
 
-        const inputCode = inputEl.value.trim().toUpperCase();
-        const hashDigitado = await sha256(inputCode);
+// ================= CHECK =================
 
-        if (hashDigitado === codigoHash) {
-            codeSection.style.display = "none";
-            downloadSection.style.display = "block";
-        } else {
-            errorMessage.style.display = "block";
-            inputEl.classList.add("error");
-            inputEl.value = "";
-            inputEl.focus();
+async function checkCode(){
+  const inputEl = document.getElementById("videoCode");
+  const error = document.getElementById("errorMessage");
 
-            setTimeout(() => {
-                inputEl.classList.remove("error");
-            }, 300);
-        }
-    }
+  tentativas++;
+  if(tentativas > maxTentativas){
+    error.style.display="block";
+    error.textContent="Muitas tentativas.";
+    return;
+  }
 
-    // ENTER envia
-    document.getElementById("videoCode")
-        .addEventListener("keypress", function(e) {
-            if (e.key === "Enter") {
-                checkCode();
-            }
-        });
+  const hashDigitado = await sha256(
+    inputEl.value.trim().toUpperCase()
+  );
+
+  if(hashDigitado === codigoHash){
+    document.getElementById("code-section").style.display="none";
+    document.getElementById("download-section").style.display="block";
+  }else{
+    error.style.display="block";
+    inputEl.classList.add("error");
+    inputEl.value="";
+    setTimeout(()=>inputEl.classList.remove("error"),300);
+  }
+}
+
+// ENTER envia
+document.getElementById("videoCode")
+.addEventListener("keypress",e=>{
+  if(e.key==="Enter") checkCode();
+});
+
+// ================= ADMIN =================
+
+// abrir admin (CTRL+SHIFT+A)
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey && e.shiftKey && e.key.toLowerCase()==="a"){
+    document.getElementById("adminModal").style.display="flex";
+  }
+});
+
+function loginAdmin(){
+  const pass = document.getElementById("adminPass").value;
+  if(pass === adminPassword){
+    document.getElementById("adminArea").style.display="block";
+  }else{
+    alert("Senha admin incorreta");
+  }
+}
+
+async function updateHash(){
+  const novoCodigo = document.getElementById("newCode").value.trim().toUpperCase();
+  if(!novoCodigo) return alert("Digite uma senha");
+
+  const novoHash = await sha256(novoCodigo);
+  localStorage.setItem("patch_hash", novoHash);
+  codigoHash = novoHash;
+
+  alert("✅ Hash atualizada com sucesso!");
+}
 </script>
 
 </body>
